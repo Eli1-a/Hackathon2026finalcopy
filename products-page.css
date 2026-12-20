@@ -1,0 +1,38 @@
+:root{--black:#0b0d0e;--gold:#d6aa4a;--cream:#ebe8e0;--muted:#aeb5b0}*{box-sizing:border-box}body{margin:0;background:var(--black);color:var(--cream);font-family:'DM Sans',sans-serif}header{height:88px;border-bottom:1px solid #303637;padding:0 max(24px,calc((100% - 1200px)/2));display:flex;align-items:center;gap:45px}.brand{display:flex;align-items:center;gap:8px;color:var(--cream);font:700 1.1rem 'Space Grotesk';text-decoration:none;margin-right:auto}.brand b{color:var(--gold);font-size:1.5rem}.brand span span{display:block;color:var(--gold);font:500 .52rem 'DM Sans';letter-spacing:.18em;margin-top:4px}nav{display:flex;gap:28px}nav a{color:var(--muted);font-size:.78rem;text-decoration:none}nav a:hover,nav a.active{color:var(--gold)}.quote{background:var(--gold);color:var(--black);font-weight:700;font-size:.76rem;padding:12px 16px;text-decoration:none}main{max-width:1200px;margin:auto;padding:82px 24px 110px}.eyebrow{color:var(--muted);font-size:.68rem;letter-spacing:.16em;font-weight:700}.lead{color:var(--muted);max-width:620px;line-height:1.55;font-size:1.02rem}.catalog{display:grid;grid-template-columns:210px 1fr;gap:38px;margin-top:65px}.filters{border-right:1px solid #303a38;padding-right:25px}.filter-group{border-top:1px solid #303a38;padding:17px 0}.filter-group b{display:block;color:var(--gold);font-size:.65rem;letter-spacing:.14em;margin-bottom:10px}.filter-group button,#clearFilters{display:block;border:0;background:transparent;color:var(--muted);padding:5px 0;cursor:pointer;font:inherit;font-size:.78rem;text-align:left}.filter-group button:hover,.filter-group button.selected,#clearFilters:hover{color:var(--gold)}#clearFilters{border-top:1px solid #303a38;padding-top:16px}.results-top{display:flex;justify-content:space-between;color:var(--muted);font-size:.76rem;margin-bottom:18px}.results-top select{background:#151b1b;color:var(--cream);border:1px solid #3c4543;padding:8px}.product-results{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.product-card{background:#171d1d;border:1px solid #39413f;transition:.25s;overflow:hidden}.product-card:hover{transform:translateY(-6px);border-color:var(--gold)}.card-image{height:230px;background-size:cover;background-position:center}.card-body{padding:18px}.card-body h2{font:600 1.25rem 'Space Grotesk';margin:0 0 10px}.card-meta{display:flex;justify-content:space-between;color:var(--muted);font-size:.7rem;margin-bottom:16px}.card-body p{color:var(--muted);font-size:.78rem;line-height:1.5;min-height:48px}.details-link{display:flex;justify-content:space-between;color:var(--gold);font-weight:700;font-size:.78rem;text-decoration:none}.details-link span{transition:.2s}.details-link:hover span{transform:translateX(6px)}.empty{grid-column:1/-1;color:var(--muted);padding:40px 0}@media(max-width:850px){header{gap:18px}nav{display:none}main{padding-top:55px}.catalog{grid-template-columns:1fr}.filters{border-right:0;border-bottom:1px solid #303a38;padding:0 0 20px;display:grid;grid-template-columns:repeat(3,1fr);gap:6px}.filter-group{border-top:0;padding:9px}.filter-group b{grid-column:1/-1}.filter-group button{font-size:.7rem}.filter-group button:nth-of-type(n+4){display:none}#clearFilters{border:0;padding:12px}.product-results{grid-template-columns:1fr 1fr}}@media(max-width:520px){.quote{display:none}.product-results{grid-template-columns:1fr}.filters{grid-template-columns:1fr 1fr}h1{font-size:3.8rem}}
+.card-image{position:relative}.card-image::before{content:attr(data-product-operation);position:absolute;z-index:2;left:14px;top:14px;background:#fff;color:#222;border-radius:999px;padding:7px 12px;font-size:.74rem;line-height:1;box-shadow:0 3px 10px #0002}.product-card:has(h2:nth-child(1)) .card-image::before{}
+
+/* Explore action: compact pill placed over each product image. */
+.product-card .card-image .details-link{
+  display:inline-flex !important;
+  align-items:center;
+  gap:9px;
+  position:absolute;
+  left:14px;
+  top:14px;
+  z-index:4;
+  margin:0;
+  width:max-content;
+  padding:10px 15px;
+  border:1.5px solid #1b1a17 !important;
+  border-radius:999px;
+  background:#fff !important;
+  color:#1b1a17 !important;
+  box-shadow:0 3px 10px rgba(0,0,0,.16);
+  font-size:.82rem;
+  font-weight:700;
+  line-height:1;
+  text-decoration:none;
+  transition:transform .22s ease, box-shadow .22s ease, background-color .22s ease;
+}
+.product-card .card-image .details-link span{
+  display:inline-block;
+  margin:0;
+  transition:transform .22s ease;
+}
+.product-card .card-image .details-link:hover{
+  transform:translateY(-2px);
+  background:#fff !important;
+  color:#1b1a17 !important;
+  box-shadow:0 6px 14px rgba(0,0,0,.2);
+}
+.product-card .card-image .details-link:hover span{transform:translateX(5px)}

@@ -1,0 +1,1 @@
+.hero{background-image:none!important;isolation:isolate}.hero-slideshow{position:absolute;inset:0;z-index:0;overflow:hidden;background:#17201f}.hero-slide{position:absolute;inset:0;background-size:cover;background-position:center;opacity:0;transition:opacity 2.4s ease-in-out}.hero-slide.active{opacity:1}.hero-copy,.hero-art{z-index:2}.hero::before{z-index:1}

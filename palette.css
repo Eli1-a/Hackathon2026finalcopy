@@ -1,0 +1,41 @@
+:root{--black:#0b0d0e;--gold:#c99a2e;--grey-900:#f7f7f5;--grey-700:#e1d4ad;--grey-500:#8a8069;--grey-300:#ffffff;--grey-100:#ffffff;--cream:#ffffff;--orange:var(--gold);--muted:#706a5d;--copy:#4c493f}
+body{background:#ffffff;color:#1b1a17}
+.section-dark,.footer,.site-header{background:#ffffff;color:#1b1a17;border-color:#eadfbf}
+.section-cream,.estimate,.reviews{background:#ffffff;color:#1b1a17}
+.section-cream h1,.section-cream h2,.section-cream h3,.estimate h1,.estimate h2,.estimate h3{color:var(--black)}
+.section-cream .section-intro,.section-cream p,.estimate p{color:#4f5958}
+.section-cream .product-card,.section-cream article{background:#ffffff;border-color:#eadfbf;color:#1b1a17}
+.section-cream .product-card p,.section-cream .review-grid p{color:#4f5958}
+.gold,em,.eyebrow.gold{color:var(--gold)}
+.button,.topbar{background:var(--gold);color:var(--black)}
+.button:hover{background:#efc866;color:var(--black)}
+.cart-drawer,dialog{background:#ffffff;color:#1b1a17}
+.assistant-card{background:#ffffff;color:#1b1a17;border:1px solid #eadfbf}
+.product-card:hover{border-color:var(--gold)}
+.filters{background:#ffffff!important;color:#1b1a17!important;border-color:#eadfbf!important}
+.product-results .product-card{background:#ffffff;color:#1b1a17;border-color:#eadfbf}
+.product-results .product-card p,.product-results .card-meta{color:var(--muted)}
+.spec-grid{background:#ffffff!important;color:#1b1a17!important;border-color:#eadfbf!important}
+.spec-grid>div{border-color:#eadfbf!important}
+.configure-below,.config-summary{background:#ffffff!important;border-color:#eadfbf!important}
+.config-option{border-color:#d8c58d;color:#1b1a17}
+.config-option:hover,.config-option.active{background:var(--gold);border-color:var(--gold);color:#ffffff}
+.product-details-page,.product-details-page body{background:#ffffff}
+header{background:#ffffff!important;color:#1b1a17!important;border-bottom:1px solid #eadfbf!important}
+header a,.nav-links a,.phone,.icon-btn,.cart-btn{color:#1b1a17}
+.hero{color:#ffffff}
+
+/* Shared supplied logo */
+.brand{display:block!important;width:190px;height:62px;flex:0 0 190px;background:url('logo-transparent.png') center center/260px auto no-repeat;font-size:0!important;line-height:0}
+.brand>*{display:none!important}
+.footer .brand{width:220px;height:72px;flex-basis:220px;background-size:300px auto}
+@media(max-width:600px){.brand{width:150px;height:54px;flex-basis:150px;background-size:210px auto}.footer .brand{width:190px;flex-basis:190px;background-size:260px auto}}
+
+.site-search{display:flex;align-items:center;height:34px;border:1px solid #48504e;background:transparent;border-radius:999px;overflow:hidden}
+.site-search input{width:145px;padding:7px 10px;border:0;outline:0;background:transparent;color:var(--soft);font:inherit;font-size:.72rem}
+.site-search input::placeholder{color:#8e9690}.site-search button{width:32px;height:100%;border:0;background:var(--gold);color:var(--black);cursor:pointer;font-size:1rem}.site-search:focus-within{border-color:var(--gold)}
+@media(max-width:850px){.site-search{width:100%}.site-search input{width:100%}}
+
+/* Rounded tactile controls */
+button,.button,.cart-btn,.icon-btn,.quote,.config-option,.details-link,.explore-product{border-radius:999px!important}
+.close{border-radius:50%!important}

@@ -1,0 +1,1 @@
+.explore-product{display:inline-flex;align-items:center;gap:8px;background:transparent;border:0;padding:0;color:var(--black);cursor:pointer}.explore-product span{display:inline-block;transition:transform .22s ease}.explore-product:hover span{transform:translateX(6px)}

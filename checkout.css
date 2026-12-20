@@ -1,0 +1,9 @@
+body{margin:0;background:#fff;color:#1b1a17;font-family:'DM Sans',sans-serif}
+.checkout-header{height:82px;padding:0 max(24px,calc((100% - 1200px)/2));display:flex;align-items:center;border-bottom:1px solid #eadfbf;background:#fff}
+.brand{display:flex;align-items:center;gap:8px;color:#1b1a17;font:700 1.1rem 'Space Grotesk';text-decoration:none;margin-right:auto}
+.brand b{color:#c99a2e;font-size:1.5rem}.brand span span{display:block;color:#c99a2e;font:500 .52rem 'DM Sans';letter-spacing:.18em;margin-top:4px}
+.back-link{color:#1b1a17;text-decoration:none;font-size:.85rem}.back-link:hover{color:#c99a2e}
+.checkout-intro{max-width:1200px;margin:0 auto;padding:65px 24px 0}.checkout-intro h1{margin:8px 0 12px;font:600 clamp(2.4rem,5vw,4.5rem) 'Space Grotesk'}.checkout-intro p:last-child{max-width:560px;color:#706a5d;line-height:1.55}
+.order-section{padding:45px max(24px,calc((100% - 1200px)/2)) 90px;background:#fff}
+.order-section h2{font:600 2rem 'Space Grotesk'}.order-products,.order-summary{background:#fff;border-color:#dfd4b5}.order-option{border-color:#e6e0d1}.order-option-info strong,.order-option-price,.order-products h3,.order-summary h3{color:#1b1a17}.order-total{border-color:#d8cda9}.order-form button{background:#c99a2e;color:#1b1a17}.order-form button:hover{background:#b8891f}
+@media(max-width:750px){.checkout-header{height:70px}.back-link{font-size:.75rem}.checkout-intro{padding-top:42px}}
